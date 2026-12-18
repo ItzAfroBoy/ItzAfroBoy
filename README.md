@@ -13,6 +13,3 @@
 <pre>
 -----|-----|-----
 </pre>
-<img height=200 src="https://readme-stats.useless.live/api?username=ItzAfroBoy&theme=onedark"/>
-<img height=200 src="https://readme-stats.useless.live/api/top-langs/?username=ItzAfroBoy&layout=compact&theme=onedark&card_width=300"/>
-</div>
